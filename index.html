@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ignis Dynamics | Graphics Design</title>
+  <link rel="icon" href="images/logo-nobg.png" type="image/png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">
+        <img src="images/logo-nobg.png" alt="Ignis Dynamics" />
+        <span>IGNIS<em>DY</em></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+      <button class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg-orbs">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Available for Projects</div>
+      <h1 class="hero-title">
+        <span>Igniting Brands</span>
+        <span class="grad-text">Through Design</span>
+      </h1>
+      <p class="hero-desc">We craft visual identities, digital art &amp; motion graphics that don't just look good — they leave a mark. Welcome to Ignis Dynamics.</p>
+      <div class="hero-actions">
+        <a href="#gallery" class="btn-primary">View Portfolio</a>
+        <a href="#contact" class="btn-ghost">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          Let's Talk
+        </a>
+        <a href="IgnisDynamics_CV.pdf" download="IgnisDynamics_CV.pdf" class="btn-cv">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><strong>120+</strong><span>Projects</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>80+</strong><span>Clients</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><strong>5+</strong><span>Years</span></div>
+      </div>
+    </div>
+    <div class="hero-logo-col">
+      <div class="hero-logo-ring">
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+        <img src="images/logo-nobg.png" alt="Ignis Dynamics Logo" class="hero-logo-img" />
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue">
+      <span>Scroll</span>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-img-col reveal">
+          <div class="about-img-frame">
+            <div class="profile-slot" id="profile-slot">
+              <div class="profile-icon">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="50" cy="38" r="22" stroke="url(#pg)" stroke-width="2"/>
+                  <path d="M12 92 C12 68 88 68 88 92" stroke="url(#pg)" stroke-width="2" stroke-linecap="round"/>
+                  <defs>
+                    <linearGradient id="pg" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                      <stop stop-color="#ff6b00"/>
+                      <stop offset="1" stop-color="#ff0055"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <img src="images/profile.jpg" alt="">
+              </div>
+            </div>
+            <!-- Swap above div with: <img src="images/profile.jpg" alt="Your Name" style="width:100%;height:100%;object-fit:cover;" /> -->
+          </div>
+          <div class="exp-pill">
+            <strong>5+</strong>
+            <span>Years of<br>Experience</span>
+          </div>
+        </div>
+        <div class="about-text reveal" style="transition-delay:.15s">
+          <p class="eyebrow">Who I Am</p>
+          <h2>Design that <span class="grad-text">ignites</span> your brand</h2>
+          <p>Ignis Dynamics is a graphics design brand built at the intersection of raw creative energy and technical precision. Like fire shaped by circuitry — every design is intentional, bold, and built to last.</p>
+          <p>We specialize in brand identities, digital illustrations, motion graphics, and visual systems that tell stories and resonate with audiences on every platform.</p>
+          <div class="skill-bars">
+            <div class="skill-bar">
+              <div class="skill-info"><span>Brand Identity</span><span>95%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:95%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Digital Illustration</span><span>90%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:90%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>Motion Graphics</span><span>85%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:85%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-info"><span>UI/UX Design</span><span>88%</span></div>
+              <div class="bar"><div class="bar-fill" style="--w:88%"></div></div>
+            </div>
+          </div>
+          <div class="about-btns">
+            <a href="#contact" class="btn-primary">Work With Me</a>
+            <a href="IgnisDynamics_CV.pdf" download="IgnisDynamics_CV.pdf" class="btn-cv">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">What We Do</p>
+        <h2>Our <span class="grad-text">Services</span></h2>
+      </div>
+      <div class="services-grid">
+        <div class="svc-card reveal">
+          <div class="svc-num">01</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 4L44 16V32L24 44L4 32V16L24 4Z" stroke="url(#g1)" stroke-width="1.5"/><circle cx="24" cy="24" r="6" fill="url(#g1)" opacity=".8"/><defs><linearGradient id="g1" x1="4" y1="4" x2="44" y2="44"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>Brand Identity</h3>
+          <p>Complete visual identity systems — logos, palettes, typography, and brand guidelines that define who you are.</p>
+        </div>
+        <div class="svc-card reveal" style="transition-delay:.1s">
+          <div class="svc-num">02</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="8" width="40" height="28" rx="3" stroke="url(#g2)" stroke-width="1.5"/><path d="M4 16h40" stroke="url(#g2)" stroke-width="1"/><path d="M12 26 L20 34 L28 26 L36 30" stroke="url(#g2)" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="g2" x1="4" y1="8" x2="44" y2="36"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>Digital Illustration</h3>
+          <p>Original artwork that communicates complex ideas with visual clarity and creative flair across all mediums.</p>
+        </div>
+        <div class="svc-card reveal" style="transition-delay:.2s">
+          <div class="svc-num">03</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="url(#g3)" stroke-width="1.5"/><path d="M16 24 L24 16 L32 24 L24 32Z" stroke="url(#g3)" stroke-width="1.5" fill="none"/><defs><linearGradient id="g3" x1="6" y1="6" x2="42" y2="42"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>Motion Graphics</h3>
+          <p>Animated visuals, intros, and motion design that add life and energy to your brand on every platform.</p>
+        </div>
+        <div class="svc-card reveal" style="transition-delay:.3s">
+          <div class="svc-num">04</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" stroke="url(#g4)" stroke-width="1.5"/><path d="M6 18h36M18 6v36" stroke="url(#g4)" stroke-width="1"/><rect x="22" y="22" width="14" height="14" rx="2" fill="url(#g4)" opacity=".5"/><defs><linearGradient id="g4" x1="6" y1="6" x2="42" y2="42"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>Interfaces that balance beauty with usability — screens that feel as good as they look across all devices.</p>
+        </div>
+        <div class="svc-card reveal" style="transition-delay:.1s">
+          <div class="svc-num">05</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36 L20 12 L32 28 L38 18 L44 24" stroke="url(#g5)" stroke-width="1.5" stroke-linecap="round" fill="none"/><path d="M8 40 L44 40" stroke="url(#g5)" stroke-width="1"/><defs><linearGradient id="g5" x1="8" y1="12" x2="44" y2="40"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>Social Media Design</h3>
+          <p>Scroll-stopping content, templates, and visual systems designed to make your brand pop on every platform.</p>
+        </div>
+        <div class="svc-card reveal" style="transition-delay:.2s">
+          <div class="svc-num">06</div>
+          <div class="svc-icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="8" y="6" width="32" height="40" rx="2" stroke="url(#g6)" stroke-width="1.5"/><path d="M14 16h20M14 22h20M14 28h14" stroke="url(#g6)" stroke-width="1.2" stroke-linecap="round"/><defs><linearGradient id="g6" x1="8" y1="6" x2="40" y2="46"><stop stop-color="#ff6b00"/><stop offset="1" stop-color="#ff0055"/></linearGradient></defs></svg>
+          </div>
+          <h3>Print Design</h3>
+          <p>Flyers, banners, packaging, and print-ready assets that extend your brand into the physical world with impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Selected <span class="grad-text">Works</span></h2>
+      </div>
+      <div class="gallery-tabs reveal">
+        <button class="gtab active" data-f="all">All</button>
+        <button class="gtab" data-f="branding">Branding</button>
+        <button class="gtab" data-f="illustration">Illustration</button>
+        <button class="gtab" data-f="ui">UI/UX</button>
+        <button class="gtab" data-f="motion">Motion</button>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gitem reveal" data-c="branding">
+          <div class="gitem-thumb gt-1"><div class="gt-inner"><span>Brand Identity</span><small>Branding</small></div></div>
+          <div class="gitem-hover">
+            <h4>Brand Identity</h4><p>Branding</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal gitem-tall" data-c="illustration" style="transition-delay:.1s">
+          <div class="gitem-thumb gt-2"><div class="gt-inner"><span>Digital Art</span><small>Illustration</small></div></div>
+          <div class="gitem-hover">
+            <h4>Digital Illustration</h4><p>Illustration</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal" data-c="ui" style="transition-delay:.15s">
+          <div class="gitem-thumb gt-3"><div class="gt-inner"><span>App Interface</span><small>UI/UX</small></div></div>
+          <div class="gitem-hover">
+            <h4>App Interface</h4><p>UI/UX</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal gitem-wide" data-c="motion" style="transition-delay:.2s">
+          <div class="gitem-thumb gt-4"><div class="gt-inner"><span>Motion Graphics</span><small>Motion</small></div></div>
+          <div class="gitem-hover">
+            <h4>Motion Reel</h4><p>Motion</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal" data-c="branding" style="transition-delay:.1s">
+          <div class="gitem-thumb gt-5"><div class="gt-inner"><span>Logo Suite</span><small>Branding</small></div></div>
+          <div class="gitem-hover">
+            <h4>Logo Suite</h4><p>Branding</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal" data-c="illustration" style="transition-delay:.2s">
+          <div class="gitem-thumb gt-6"><div class="gt-inner"><span>Concept Art</span><small>Illustration</small></div></div>
+          <div class="gitem-hover">
+            <h4>Concept Art</h4><p>Illustration</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal" data-c="ui" style="transition-delay:.1s">
+          <div class="gitem-thumb gt-7"><div class="gt-inner"><span>Web Design</span><small>UI/UX</small></div></div>
+          <div class="gitem-hover">
+            <h4>Web Design</h4><p>UI/UX</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+        <div class="gitem reveal" data-c="branding" style="transition-delay:.15s">
+          <div class="gitem-thumb gt-8"><div class="gt-inner"><span>Packaging</span><small>Branding</small></div></div>
+          <div class="gitem-hover">
+            <h4>Packaging Design</h4><p>Branding</p>
+            <button class="gitem-btn">View</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lb-close" id="lb-close">&times;</button>
+    <div class="lb-body" id="lb-body"></div>
+    <div class="lb-nav">
+      <button id="lb-prev">&#8592;</button>
+      <button id="lb-next">&#8594;</button>
+    </div>
+  </div>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Get In Touch</p>
+        <h2>Let's Build Something <span class="grad-text">Extraordinary</span></h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <p class="contact-intro">Have a project in mind? Ready to ignite your brand? Drop a message and let's create something that burns bright.</p>
+          <div class="cinfo-list">
+            <div class="cinfo-item">
+              <div class="cinfo-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </div>
+              <div>
+                <strong>Email</strong>
+                <span>ignisdynamics@gmail.com</span>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17.657 16.657L13.414 20.9a2 2 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </div>
+              <div>
+                <strong>Location</strong>
+                <span>Available Worldwide</span>
+              </div>
+            </div>
+            <div class="cinfo-item">
+              <div class="cinfo-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <strong>Availability</strong>
+                <span>Mon – Fri, 9AM – 6PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="socials">
+            <a href="#" class="soc" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="Behance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 6h8a4 4 0 010 8H3V6z"/><path d="M3 14h9a4 4 0 010 8H3v-8z"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" class="soc" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l16 16M20 4L4 20"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right reveal" style="transition-delay:.15s">
+          <form id="contact-form">
+            <div class="form-row">
+              <div class="fg">
+                <label for="from_name">Your Name</label>
+                <input type="text" id="from_name" name="from_name" placeholder="John Doe" required />
+              </div>
+              <div class="fg">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="fg">
+              <label for="service_type">Service Needed</label>
+              <select id="service_type" name="service_type">
+                <option value="">Select a service…</option>
+                <option value="Brand Identity">Brand Identity</option>
+                <option value="Digital Illustration">Digital Illustration</option>
+                <option value="Motion Graphics">Motion Graphics</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Social Media Design">Social Media Design</option>
+                <option value="Print Design">Print Design</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-submit" id="submit-btn">
+              <span id="btn-text">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z"/></svg>
+            </button>
+            <div class="form-msg" id="form-msg"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="images/logo-nobg.png" alt="Ignis Dynamics" />
+          <div>
+            <p>IGNIS <span class="grad-text">DYNAMICS</span></p>
+            <small>Design that ignites.</small>
+          </div>
+        </div>
+        <nav class="footer-nav">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 Ignis Dynamics. All rights reserved.</p>
+      </div>
+    </div>
+    <div class="footer-line"></div>
+  </footer>
+
+  <a href="#home" class="totop" id="totop">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 15l-6-6-6 6"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
